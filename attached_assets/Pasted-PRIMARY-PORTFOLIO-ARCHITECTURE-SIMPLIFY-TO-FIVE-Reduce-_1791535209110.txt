@@ -1,0 +1,343 @@
+PRIMARY PORTFOLIO ARCHITECTURE — SIMPLIFY TO FIVE
+
+Reduce all primary apartment navigation to FIVE destinations.
+
+01 — THE WORK
+Physical object: TELEVISION
+
+Purpose:
+Immediate proof.
+
+Contains:
+- Creative Director showreel
+- Selected finished work
+- High-impact visual moments
+- Short featured project previews
+
+Question this answers:
+"What does Brittney make?"
+
+
+02 — PROJECTS
+Physical object: VHS COLLECTION
+
+Purpose:
+Depth and case studies.
+
+Contains:
+- Grand Rapids Rise
+- Bingo Loco
+- Rave Round
+- Real By Design
+- Lesbians Who Tech
+- future selected projects
+
+Each case study should demonstrate:
+
+CONTEXT
+CHALLENGE
+INSIGHT
+BIG IDEA
+CREATIVE DIRECTION
+EXPERIENCE
+EXECUTION
+LEADERSHIP
+IMPACT
+
+Question this answers:
+"Can she actually lead major creative work from idea through execution?"
+
+
+03 — THE PROCESS
+Physical object: SKETCHBOOK
+
+Purpose:
+Show how Brittney thinks.
+
+Contains:
+- strategy
+- research
+- creative concepts
+- treatments
+- moodboards
+- storytelling
+- storyboards
+- show flows
+- run of show thinking
+- experience design
+- production thinking
+- iteration
+- creative decision-making
+
+Question this answers:
+"How does Brittney get from problem to idea to experience?"
+
+
+04 — ABOUT + CAPABILITIES
+Physical object: GAME CONTROLLER / PLAYER ONE
+
+Purpose:
+Explain the person and executive-level capability behind the work.
+
+Contains:
+
+BRITTNEY JENKINS
+Creative Director + Executive Producer
+
+Bio
+
+Career story
+
+10+ years experience
+
+80–100+ monthly live productions
+
+200+ markets
+
+50+ live event professionals led
+
+Core capabilities:
+
+Creative Direction
+Executive Production
+Experiential
+Live Entertainment
+Professional Sports / Game Presentation
+Show Design
+Storytelling
+Creative Strategy
+Creative Operations
+Team Leadership
+
+Industries / environments
+
+Resume download
+
+Question this answers:
+"Who is Brittney and what can I hire her to lead?"
+
+
+05 — CONTACT
+Physical object: TELEPHONE
+
+Purpose:
+Conversion.
+
+Contains:
+
+WANNA MAKE SOMETHING?
+
+Email
+LinkedIn
+Contact information
+Resume shortcut
+
+Question this answers:
+"How do I talk to Brittney?"
+
+
+============================================================
+SECONDARY INTERACTIONS
+============================================================
+
+Secondary interactions DO NOT appear in the primary index.
+
+ARENA CREDENTIAL
+Shortcut directly to Grand Rapids Rise case study.
+
+ANSWERING MACHINE
+Testimonials / collaborator messages.
+
+RECORD PLAYER
+Music direction / entertainment programming mini-experience.
+
+NEWSPAPER
+Optional editorial biography / press-style Easter egg.
+
+These are supporting experiences.
+
+They are not required to understand the portfolio.
+
+
+============================================================
+EASTER EGGS
+============================================================
+
+The following are discovery-only:
+
+Couch
+Painting
+Window
+Lamp
+Refrigerator
+Plant
+Cats
+Books
+Photography
+Random VHS
+Personal objects
+
+Do not include them in navigation.
+
+Do not permanently label them.
+
+
+============================================================
+REMOVE FLOATING OBJECT LABELS
+============================================================
+
+IMPORTANT UX CHANGE:
+
+Do NOT place text boxes beside interactive objects.
+
+The current implementation creates too much visual clutter and creates
+collision/overlap problems.
+
+Instead use TWO interaction signals only:
+
+1. YELLOW OBJECT SILHOUETTE
+2. FIXED LOWER INTERACTION INDEX
+
+
+RESTING STATE:
+
+No object outlines.
+No floating labels.
+No hotspot dots.
+No arrows.
+
+
+Bottom index:
+
+01 THE WORK
+02 PROJECTS
+03 THE PROCESS
+04 ABOUT + CAPABILITIES
+05 CONTACT
+
+
+When the physical TELEVISION is hovered:
+
+- television receives yellow silhouette
+- television performs micro-animation
+- lower index activates:
+
+01 THE WORK — TELEVISION
+
+
+When SKETCHBOOK is hovered:
+
+- sketchbook receives yellow silhouette
+- page subtly moves
+- lower index activates:
+
+03 THE PROCESS — SKETCHBOOK
+
+
+When GAME CONTROLLER is hovered:
+
+- controller receives yellow silhouette
+- controller performs micro-animation
+- lower index activates:
+
+04 ABOUT + CAPABILITIES — PLAYER ONE
+
+
+Do NOT place explanatory copy beside the object.
+
+
+============================================================
+INDEX HOVER
+============================================================
+
+The same system works in reverse.
+
+Hover:
+
+02 PROJECTS
+
+→ VHS collection receives yellow outline
+→ VHS performs micro-animation
+
+Hover:
+
+03 THE PROCESS
+
+→ sketchbook receives yellow outline
+→ page moves
+
+Hover:
+
+04 ABOUT + CAPABILITIES
+
+→ game controller receives yellow outline
+
+
+Clicking either the index item OR physical object opens the same destination.
+
+
+============================================================
+EASTER EGG HOVER
+============================================================
+
+Easter eggs should NOT create floating labels.
+
+When an Easter egg is discovered:
+
+Object receives subtle yellow silhouette.
+
+Use ONE FIXED caption position in the interface.
+
+For example bottom-left above the index:
+
+YOU FOUND SOMETHING.
+
+or, where appropriate:
+
+[CAT NAME]
+
+
+Because this caption always occupies the same interface location,
+Easter-egg labels can NEVER collide with objects or other labels.
+
+
+============================================================
+FINAL UI PRINCIPLE
+============================================================
+
+The room should NEVER resemble an annotated diagram.
+
+At rest:
+
+THE APARTMENT IS CLEAN.
+
+During interaction:
+
+ONE OBJECT IS ACTIVE.
+
+ONE INDEX ITEM IS ACTIVE.
+
+ONE MICRO-ANIMATION MAY OCCUR.
+
+Everything else remains quiet.
+
+Never display multiple active object labels simultaneously.
+
+Never display multiple yellow object outlines simultaneously.
+
+Never allow interaction typography to overlap the physical room.
+
+The system should feel:
+
+DISCOVERABLE
+CINEMATIC
+INTUITIVE
+QUIET
+PREMIUM
+
+not:
+
+INSTRUCTIONAL
+ANNOTATED
+BUSY
+GAME-HUD HEAVY

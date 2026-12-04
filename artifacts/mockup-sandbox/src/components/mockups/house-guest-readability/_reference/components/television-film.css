@@ -1,0 +1,7 @@
+.television-film { margin: 24px 0 30px; }
+.television-film h3 { margin: 8px 0 18px; color: var(--gold-bright); font: 500 clamp(20px, 3vw, 27px)/1.3 var(--app-font-serif); }
+.television-film video { display: block; width: 100%; aspect-ratio: 1920 / 1012; object-fit: contain; background: #090807; border: 1px solid rgba(213, 183, 95, .3); }
+.television-film .small-note a { color: var(--gold-bright); text-decoration: underline; }
+.television-film--cinematic { width: 100%; margin: 0; }
+.television-film--cinematic video { aspect-ratio: 16 / 9; border: 0; }
+.television-film--cinematic .small-note { margin: 12px 0 0; }

@@ -1,0 +1,38 @@
+.np-backdrop { position: fixed; inset: 0; z-index: 10; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 40%, rgba(60,38,20,.9), rgba(14,9,5,.97)); animation: np-cut .35s both ease-out; }
+@keyframes np-cut { from { opacity: 0; transform: scale(1.05); } to { opacity: 1; transform: none; } }
+.np-frame { position: relative; width: min(980px, 96vw); max-height: 94dvh; outline: none; }
+.np-close { position: absolute; top: -6px; right: -6px; z-index: 5; width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid rgba(213,183,95,.5); background: #211a12; color: #e1c96f; cursor: pointer; }
+.np-scroll { max-height: 94dvh; overflow-y: auto; overflow-x: hidden; padding: 14px; }
+.np-sheet { --paper: #e8dcc0; position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); perspective: 2200px; transform-origin: center; box-shadow: 0 30px 70px rgba(0,0,0,.55); background: var(--paper); color: #2a2216; animation: np-slide 1.3s .15s both cubic-bezier(.3,.7,.2,1); }
+.np-sheet > *, .np-page { min-width: 0; overflow-wrap: anywhere; }
+@keyframes np-slide { from { transform: translateX(25%) scale(.9) rotate(-2deg); box-shadow: 0 10px 20px rgba(0,0,0,.4); } to { transform: none; } }
+.np-page { padding: clamp(18px, 3vw, 36px); background: linear-gradient(90deg, rgba(120,90,40,.06), transparent 8%, transparent 92%, rgba(120,90,40,.1)), var(--paper); font-family: var(--app-font-serif); }
+.np-fold { position: absolute; top: 0; bottom: 0; left: 50%; width: 2px; background: rgba(60,40,15,.28); box-shadow: 0 0 14px rgba(60,40,15,.25); z-index: 2; }
+.np-right-wrap { position: relative; transform-style: preserve-3d; transform-origin: left center; animation: np-unfold 1.2s .3s both cubic-bezier(.3,.7,.2,1); }
+@keyframes np-unfold { from { transform: rotateY(-178deg); } to { transform: rotateY(0); } }
+.np-right-wrap .np-right { backface-visibility: hidden; height: 100%; }
+.np-back { position: absolute; inset: 0; transform: rotateY(180deg); backface-visibility: hidden; background: linear-gradient(270deg, #cdbd9a, var(--paper)); }
+.np-masthead { display: flex; justify-content: space-between; border-bottom: 3px double #2a2216; padding-bottom: 8px; font: 500 12px/1.4 var(--app-font-mono); letter-spacing: .12em; text-transform: uppercase; }
+.np-left h2 { margin: 18px 0 8px; font: 700 clamp(28px, 4.6vw, 48px)/.98 var(--app-font-serif); letter-spacing: -.03em; }
+.np-left h2 i { color: #9a6a12; font-weight: 600; }
+.np-deck { margin: 0 0 18px; padding: 6px 0; border-block: 1px solid #2a2216; font: 500 12px/1.45 var(--app-font-mono); letter-spacing: .1em; }
+.np-page h3 { margin: 18px 0 6px; font: 500 12px/1.45 var(--app-font-mono); letter-spacing: .13em; text-transform: uppercase; color: #8a5f10; }
+.np-page p { margin: 0; font: 400 13px/1.7 var(--app-font-serif); }
+.np-drop::first-letter { float: left; font: 700 44px/.85 var(--app-font-serif); padding: 4px 6px 0 0; }
+.np-pending { font-style: italic; color: #6b5d45; }
+.np-list { list-style: none; margin: 0; padding: 0; }
+.np-list li { padding: 7px 0; border-bottom: 1px solid rgba(42,34,22,.2); display: flex; flex-direction: column; }
+.np-list span { font: 12px/1.45 var(--app-font-mono); color: #5e5039; }
+.np-tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.np-tags li { border: 1px solid #2a2216; padding: 5px 9px; font: 11px/1.4 var(--app-font-mono); letter-spacing: .035em; text-transform: uppercase; }
+.np-metrics div { display: flex; justify-content: space-between; border-bottom: 1px solid rgba(42,34,22,.2); padding: 6px 0; }
+.np-page .pending-link button { border-color: #6b5d45; color: #4d4129; }
+.np-page .pending-link small { color: #6b5d45; }
+.np-page .pending-link.is-live { color: #6b3f00; }
+@media (max-width: 760px) {
+  .np-sheet { grid-template-columns: minmax(0, 1fr); perspective: none; animation-name: np-slide-mobile; }
+  .np-fold, .np-back { display: none; }
+  .np-right-wrap { animation: none; }
+}
+@keyframes np-slide-mobile { from { opacity: .75; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .np-sheet, .np-right-wrap, .np-backdrop { animation: none !important; } }

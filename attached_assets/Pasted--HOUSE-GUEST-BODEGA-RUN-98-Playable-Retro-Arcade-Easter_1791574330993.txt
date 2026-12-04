@@ -1,0 +1,516 @@
+# HOUSE GUEST — BODEGA RUN ’98
+
+## Playable Retro Arcade Easter Egg — Claude/Replit Build Prompt
+
+You are working inside my EXISTING interactive portfolio website, **HOUSE GUEST**, created for Brittney Jenkins, Creative Director + Executive Producer.
+
+Your task is to build and integrate a fully playable, nostalgic, 1990s-inspired pixel-art mini-game called:
+
+# BODEGA RUN ’98
+
+**GET THE BEC. CATCH THE TRAIN.**
+
+This is a hidden Easter egg activated by interacting with the physical video game controller inside the HOUSE GUEST apartment.
+
+**IMPORTANT: This is an implementation request. Build the working game, not merely a concept, visual mockup, or prototype with fake gameplay.**
+
+---
+
+## 1. PROTECT THE EXISTING HOUSE GUEST EXPERIENCE
+
+Before changing any code, inspect the existing project architecture and identify:
+
+* The approved apartment master image
+* The controller hotspot and interaction
+* The CRT television hotspot
+* Existing camera transitions
+* Existing hover outlines
+* Sound controls
+* Navigation and return-to-apartment behavior
+
+Do not rebuild the website.
+
+Do not regenerate or replace the apartment image.
+
+Do not change the painting, sofa, controller placement, television placement, lighting, camera angle, furniture, or any other existing environmental details.
+
+The mini-game must integrate into the existing experience without disrupting other interactions.
+
+---
+
+## 2. THE CREATIVE CONCEPT
+
+BODEGA RUN ’98 is a fictional, forgotten New York arcade game from 1998.
+
+The player is running late, hungry, and determined to get a bacon, egg & cheese before catching the subway.
+
+The city is working against them.
+
+Pigeons are everywhere.
+
+Someone is blocking the sidewalk.
+
+Trash bags are obstacles.
+
+The train is coming.
+
+And the bodega guy has absolutely no sense of urgency.
+
+**MISSION: SECURE THE BEC. CATCH THE TRAIN. MIND YOUR BUSINESS.**
+
+The humor should feel authentically New York, playful and observational, without becoming a parody of New Yorkers.
+
+Target playtime: **45–60 seconds per successful run.**
+
+The game should be easy to understand, satisfying to replay, and genuinely fun.
+
+---
+
+## 3. VISUAL DIRECTION
+
+Create a fully original pixel-art game inspired by late-1990s console and arcade aesthetics.
+
+Visual characteristics:
+
+* Crisp, chunky 16-bit-style pixel art
+* Native 4:3 composition
+* Side-scrolling gameplay
+* Expressive sprite animation
+* Limited, cohesive color palette
+* Warm city sunsets and deep urban shadows
+* Recognizable NYC architectural details
+* Handcrafted pixel-art signage
+* Retro score counters and heart icons
+* Original chiptune sound design
+
+Environment details should include:
+
+* Brownstones
+* Fire escapes
+* Corner bodegas
+* Subway entrances
+* Steam grates
+* Yellow taxis
+* Streetlights
+* Trash bags
+* Pigeons
+* Bodega cats
+* Coffee cups
+* Newspaper stands
+
+Do not use generic emojis as game sprites.
+
+Do not use modern vector-style characters, stock images, or 3D environments.
+
+Do not copy copyrighted video game assets or music.
+
+Use original pixel-art assets, including coherent temporary assets where necessary.
+
+---
+
+## 4. THE HOUSE GUEST CONTROLLER INTERACTION
+
+The mini-game begins inside the existing apartment.
+
+### Step 1 — Discover the controller
+
+At rest, the controller remains a normal physical object.
+
+No permanent label, outline, or hotspot marker.
+
+When hovered, it receives the existing thin warm-yellow interactive outline.
+
+### Step 2 — Click the controller
+
+Clicking the controller triggers:
+
+1. A subtle controller interaction.
+2. The existing CRT television flickers on.
+3. Brief analog static appears.
+4. The television displays the BODEGA RUN ’98 title screen.
+5. A cinematic camera push moves toward the television.
+6. The game transitions into a larger dedicated play view.
+
+The visitor must understand that the game has started **on the apartment television**.
+
+Do not abruptly open an unrelated browser page.
+
+### Step 3 — Game presentation
+
+The playable game fills an appropriately scaled 4:3 CRT-style viewing area.
+
+Maintain the nostalgic presentation through restrained scanlines, subtle screen curvature or vignette, and pixel-perfect scaling.
+
+Gameplay must remain readable.
+
+### Step 4 — Return to apartment
+
+When the player finishes or quits, reverse the transition.
+
+Return to the exact approved HOUSE GUEST apartment master state.
+
+No furniture, objects, lighting, or room details should change.
+
+---
+
+## 5. TITLE SCREEN
+
+Display:
+
+**HOUSE GUEST ENTERTAINMENT SYSTEM™**
+
+# BODEGA RUN ’98
+
+**GET THE BEC. CATCH THE TRAIN.**
+
+PRESS ENTER TO START
+
+HOW TO PLAY
+
+BACK TO APARTMENT
+
+At the bottom:
+
+© 1998 · SOMEWHERE IN NEW YORK
+
+Use original retro arcade typography and pixel-art graphics.
+
+Include a short, original chiptune title melody when sound is enabled.
+
+---
+
+## 6. LEVEL ONE — THE BLOCK
+
+**Objective: Reach the corner bodega.**
+
+This is a short side-scrolling platforming sequence.
+
+The player runs along a New York sidewalk.
+
+### Controls
+
+* Left arrow / A: Move left
+* Right arrow / D: Move right
+* Space / Up arrow: Jump
+
+### Obstacles
+
+* Trash bags
+* Pigeons
+* Slow-moving pedestrians
+* Sidewalk hazards
+
+### Collectibles
+
+* Loose change: +100 points
+* Coffee: +250 points
+
+The player starts with three hearts.
+
+Taking damage removes one heart and briefly grants invulnerability.
+
+Use actual collision detection.
+
+Characters and obstacles must move and respond correctly.
+
+The player reaches the bodega entrance to complete the level.
+
+**Target duration: 15–20 seconds.**
+
+---
+
+## 7. LEVEL TWO — THE BODEGA
+
+**Objective: Order the perfect bacon, egg & cheese.**
+
+Transition to a pixel-art bodega interior.
+
+Include:
+
+* Shelves stocked with products
+* A deli counter
+* A cashier
+* A bodega cat
+* A grill
+* A menu board
+
+The cashier greets the player:
+
+**“WHATCHU WANT, BOSS?”**
+
+The player completes a simple timing challenge.
+
+A moving indicator travels across a meter.
+
+Press Space when the indicator reaches the highlighted target area.
+
+Complete four steps:
+
+1. BACON
+2. EGG
+3. CHEESE
+4. KAISER ROLL
+
+Successful timing earns +200 points per step.
+
+Missed timing reduces the sandwich-quality score but does not permanently stop progress.
+
+When the order is complete, display:
+
+**ORDER UP, BOSS!**
+
+The player receives a foil-wrapped BEC.
+
+Play a short register ding.
+
+**Target duration: 10–15 seconds.**
+
+---
+
+## 8. LEVEL THREE — THE TRAIN
+
+**Objective: Catch the subway before the doors close.**
+
+The player exits the bodega holding the sandwich.
+
+The environment transitions toward a subway entrance and platform.
+
+This level moves slightly faster.
+
+Include:
+
+* Subway stairs
+* Platform columns
+* Tile walls
+* Subway signage
+* Train headlights
+* Closing-door warning
+* A visible countdown
+
+The player must avoid obstacles and reach the train before departure.
+
+The countdown should create excitement without making the game excessively difficult.
+
+**Target duration: 15–20 seconds.**
+
+---
+
+## 9. SCORING AND LIVES
+
+The game starts with:
+
+**3 HEARTS**
+
+Score system:
+
+| Action                     | Points |
+| -------------------------- | -----: |
+| Collect loose change       |   +100 |
+| Collect coffee             |   +250 |
+| Successful sandwich timing |   +200 |
+| Catch the train            | +1,000 |
+| Each remaining heart       |   +500 |
+
+Display score, hearts, and relevant countdown information at the top of the game.
+
+All values should be easy to adjust in a central configuration file.
+
+---
+
+## 10. ENDINGS
+
+### Good ending — Train caught
+
+Display:
+
+# YOU MADE IT.
+
+BEC secured. Train caught.
+
+**A REAL NEW YORK MINUTE.**
+
+Show a small pixel-art victory animation.
+
+Options:
+
+PLAY AGAIN
+
+BACK TO APARTMENT
+
+### Bad ending — Train missed
+
+Display:
+
+# YOU MISSED IT.
+
+BEC secured. Train gone.
+
+**HONESTLY? STILL A WIN.**
+
+Options:
+
+TRY AGAIN
+
+BACK TO APARTMENT
+
+If the player loses all three hearts before finishing, display a short game-over screen with retry and exit options.
+
+Failure should feel funny, not punishing.
+
+---
+
+## 11. SECRET REWARD — THE HOUSE SPECIAL
+
+Create an optional hidden achievement called:
+
+**THE HOUSE SPECIAL**
+
+Unlock requirements:
+
+* Catch the train
+* Finish with all three hearts
+* Collect at least five coins
+
+When unlocked, display:
+
+**HOUSE SPECIAL UNLOCKED.**
+
+Reveal a collectible pixel-art Polaroid featuring the HOUSE GUEST apartment.
+
+This should feel like a secret collectible from a vintage video game.
+
+Do not make this reward necessary to complete the game.
+
+---
+
+## 12. SOUND DESIGN
+
+Create original retro sound effects:
+
+* Chiptune title melody
+* Sidewalk gameplay loop
+* Jump sound
+* Coin pickup
+* Coffee pickup
+* Damage sound
+* Bodega register ding
+* Sandwich completion sound
+* Subway arrival
+* Closing-door chime
+* Victory melody
+* Game-over sting
+
+Respect the existing HOUSE GUEST sound toggle.
+
+Do not autoplay audio before the browser permits it.
+
+Include mute and pause functionality.
+
+---
+
+## 13. MOBILE AND KEYBOARD SUPPORT
+
+Desktop controls:
+
+* A / D or left / right arrows: Move
+* Space / Up arrow: Jump
+* Space: Stop the timing meter
+* Enter: Start / confirm
+* Escape: Pause / exit
+
+Mobile controls:
+
+* Left button
+* Right button
+* Jump button
+* Contextual timing button for the bodega challenge
+
+Touch controls must be large enough to use comfortably.
+
+Prevent gameplay keys from scrolling the page while the game has focus.
+
+Restore normal keyboard behavior when the game closes.
+
+---
+
+## 14. TECHNICAL IMPLEMENTATION
+
+Use **Phaser 3** if compatible with the existing application.
+
+Otherwise, implement a lightweight HTML Canvas game with proper animation loops and collision detection.
+
+Do not create a separate disconnected application.
+
+Recommended internal game states:
+
+* idle
+* title
+* instructions
+* level1
+* level2
+* level3
+* paused
+* won
+* lost
+* exiting
+
+Use a logical game resolution such as 320 × 240.
+
+Scale using nearest-neighbor rendering so pixels remain sharp.
+
+Maintain a 4:3 aspect ratio.
+
+Use delta-time movement and reliable collision handling.
+
+Lazy-load the game and its assets only when the controller is activated.
+
+Clean up event listeners, audio, animation loops, and timers when exiting.
+
+Respect reduced-motion settings.
+
+---
+
+## 15. REQUIRED QUALITY CHECKS
+
+Before considering the implementation complete, verify:
+
+* The controller launches the CRT startup sequence.
+* The television displays the game title.
+* The camera transition originates from the television.
+* All three levels are genuinely playable.
+* Character movement and jumping work.
+* Collisions and pickups function.
+* The bodega timing challenge works.
+* The train countdown works.
+* Hearts and scoring update accurately.
+* Win and loss conditions work.
+* The secret achievement can unlock.
+* Keyboard and touch controls work.
+* The game can be paused, restarted, and exited.
+* Sound respects the existing HOUSE GUEST settings.
+* Returning restores the original apartment.
+* No other HOUSE GUEST interactions are broken.
+
+Run available build, lint, and tests and resolve errors.
+
+---
+
+## 16. IMPLEMENTATION INSTRUCTIONS
+
+First inspect the existing repository and briefly identify which components and files need to change.
+
+Then build the actual playable game and integrate it into HOUSE GUEST.
+
+Do not stop after generating a design document.
+
+Do not substitute screenshots or prerecorded animation for functional gameplay.
+
+If final art or audio is unavailable, create consistent original pixel-art placeholders that can later be replaced without rewriting the game.
+
+Preserve the approved apartment exactly.
+
+**The final result should feel like someone found an old controller in Brittney's apartment, turned on the television, and discovered a surprisingly fun, completely unnecessary New York arcade game from 1998.**
+
+The entire HOUSE GUEST portfolio is not a video game.
+
+**This one hidden corner of it absolutely is.**

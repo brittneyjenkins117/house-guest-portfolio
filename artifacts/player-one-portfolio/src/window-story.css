@@ -1,0 +1,47 @@
+.hg.is-window .hg-chrome { opacity: 0; transition: opacity .9s ease; }
+.hg.is-window .scene-hotspot { stroke-opacity: 0; fill-opacity: 0; }
+.hg.is-window .soundtrack-dock { z-index: 41; top: auto; left: auto; right: 24px; bottom: 90px; }
+.window-story { position: fixed; inset: 0; z-index: 40; overflow: hidden; background: #2b1520; color: #f4e6cc; opacity: 0; pointer-events: none; animation: ws-in .9s 1s ease forwards; font-family: var(--app-font-sans); }
+.window-story.is-ready { pointer-events: auto; }
+.window-story.is-closing { animation: none; opacity: 1; transition: opacity .7s ease; opacity: 0; pointer-events: none; }
+@keyframes ws-in { to { opacity: 1; } }
+.ws-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.ws-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(43,21,32,.78), rgba(43,21,32,.18) 62%, transparent), linear-gradient(transparent 55%, rgba(30,14,22,.7)); }
+.ws-top { position: absolute; top: env(safe-area-inset-top, 0px); left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; padding: 12px max(clamp(16px, 3vw, 36px), env(safe-area-inset-right, 0px)) 12px max(clamp(16px, 3vw, 36px), env(safe-area-inset-left, 0px)); }
+.ws-controls { display: flex; align-items: center; gap: 16px; }
+.ws-eyebrow { font: 500 12px/1.5 var(--app-font-mono); letter-spacing: .17em; text-transform: uppercase; color: #e6c978; }
+.ws-x, .ws-arrow { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; border: 1px solid rgba(230,201,120,.5); background: rgba(30,14,22,.45); color: #f4e6cc; cursor: pointer; }
+.ws-x:hover, .ws-arrow:not(:disabled):hover { background: rgba(230,201,120,.2); }
+.ws-arrow:disabled { opacity: .3; cursor: default; }
+.window-story button:focus-visible { outline: 2px solid #e6c978; outline-offset: 3px; }
+.ws-copy { position: absolute; left: clamp(20px, 6vw, 96px); top: 50%; translate: 0 -50%; max-width: min(560px, 86vw); max-height: calc(100dvh - 150px); overflow-y: auto; overscroll-behavior: contain; animation: ws-step .7s ease both; text-shadow: 0 2px 18px rgba(30,14,22,.7); }
+@keyframes ws-step { from { opacity: 0; transform: translateY(10px); } }
+.ws-kicker { margin: 0 0 14px; font: 500 12px/1.5 var(--app-font-mono); letter-spacing: .16em; text-transform: uppercase; color: #e6c978; }
+.ws-line-block { margin: 0; display: grid; gap: .35em; font: 500 clamp(24px, 3.4vw, 44px)/1.18 var(--app-font-serif); color: #f7ead0; overflow-wrap: anywhere; }
+.ws-title .ws-line-block { font-size: clamp(54px, 10vw, 140px); line-height: .92; letter-spacing: -.02em; gap: 0; }
+.ws-title .ws-line-block span:last-child { color: #e6c978; font-style: italic; }
+.ws-close .ws-line-block span:last-child { color: #e6c978; font-style: italic; }
+.ws-nav { position: absolute; left: 0; right: 0; bottom: env(safe-area-inset-bottom, 0px); display: flex; align-items: center; gap: 18px; padding: 12px max(clamp(16px, 3vw, 36px), env(safe-area-inset-right, 0px)) 16px max(clamp(16px, 3vw, 36px), env(safe-area-inset-left, 0px)); }
+.ws-text { display: inline-flex; gap: 8px; align-items: center; background: none; border: 0; color: #f4e6cc; font: 500 12px/1.4 var(--app-font-mono); letter-spacing: .1em; text-transform: uppercase; cursor: pointer; min-height: 44px; }
+.ws-count { margin-left: auto; font: 400 12px var(--app-font-mono); letter-spacing: .1em; color: #ead9b9; }
+.ws-arrows { display: flex; gap: 8px; }
+@media (max-width: 760px) {
+  .window-story { background: linear-gradient(#5a2a3a, #24111a 70%); }
+  .ws-image { height: 52dvh; object-fit: contain; object-position: 50% 50%; top: 56px; inset: 56px 0 auto 0; width: 100%; }
+  .ws-shade { background: linear-gradient(transparent 36%, rgba(36,17,26,.96) 58%); }
+  .ws-copy { top: auto; bottom: 96px; translate: 0 0; left: 20px; right: 20px; max-width: none; }
+  .ws-title .ws-line-block { font-size: clamp(48px, 15vw, 72px); }
+  .ws-line-block { font-size: clamp(22px, 6vw, 28px); }
+  .hg.is-window .soundtrack-dock { top: 76px; bottom: auto; right: 12px; width: 200px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .window-story { animation: none; opacity: 1; }
+  .window-story.is-closing { transition: none; }
+  .ws-copy { animation: none; }
+  .hg.is-window .hg-chrome { transition: none; }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .ws-copy { top: 52%; left: 5vw; max-width: min(55vw, 620px); }
+  .ws-nav { padding-block: 6px; gap: 10px; }
+  .ws-title .ws-line-block { font-size: clamp(38px, 11vh, 62px); }
+}

@@ -1,0 +1,16 @@
+.door-backdrop { position: fixed; inset: 0; z-index: 10; pointer-events: none; transition: opacity .45s ease; }
+.door-backdrop.is-closing { opacity: 0; }
+.door-card { position: absolute; left: clamp(14px, 3vw, 36px); bottom: max(78px, env(safe-area-inset-bottom)); max-width: min(410px, calc(100vw - 28px)); padding-right: 48px; pointer-events: auto; outline: none; text-shadow: 0 1px 8px rgba(0,0,0,.9); }
+.door-close { position: absolute; right: 0; top: -8px; width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: transparent; color: #eee3cf; cursor: pointer; }
+.door-close:focus-visible { outline: 1px solid var(--gold); outline-offset: 2px; }
+.door-copy h2 { margin: 0 0 8px; font: 500 clamp(26px, 3vw, 34px)/1 var(--app-font-serif); letter-spacing: -.03em; color: #eee3cf; }
+.door-copy > p { margin: 0 0 16px; font: italic 500 18px var(--app-font-serif); color: #e1c96f; }
+.pending-link { display: inline-flex; flex-direction: column; gap: 6px; }
+.pending-link button, .pending-link.is-live { padding: 11px 14px; border: 1px dashed rgba(213,183,95,.5); background: transparent; color: #e1c96f; font: 12px/1.45 var(--app-font-mono); letter-spacing: .06em; text-align: left; }
+.pending-link button:disabled { opacity: .6; cursor: not-allowed; }
+.pending-link.is-live { border-style: solid; text-decoration: none; }
+.pending-link small { font: 12px/1.5 var(--app-font-mono); color: #b9ae9c; }
+.door-copy .pending-link button, .door-copy .pending-link.is-live { padding: 10px 0; border: 0; }
+.door-copy .pending-link small { color: #d1c7b4; max-width: 280px; line-height: 1.5; }
+.door-copy .pending-link small { max-width: min(340px, 70vw); }
+@media (prefers-reduced-motion: reduce) { .door-backdrop { transition: none; } }

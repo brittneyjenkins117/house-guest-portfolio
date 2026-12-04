@@ -1,0 +1,49 @@
+.soundtrack-dock {
+  position: fixed;
+  top: var(--soundtrack-top, 20vh);
+  left: var(--soundtrack-left, 55vw);
+  z-index: 21;
+  display: flex;
+  box-sizing: border-box;
+  width: min(246px, calc(100vw - 16px));
+  height: 202px;
+  color: #e9dfc9;
+  background: rgba(32, 29, 25, .84);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(233, 223, 201, .24);
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .28);
+}
+.soundtrack-dock[hidden] { display: none; }
+.soundtrack-dock-header { display: flex; align-items: center; width: 44px; flex: 0 0 44px; min-width: 0; padding: 6px 4px; }
+.soundtrack-dock-actions { display: flex; align-items: center; flex-direction: column; justify-content: space-between; height: 100%; width: 100%; gap: 3px; }
+.soundtrack-dock-header button, .soundtrack-dock-header a {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+.soundtrack-dock-header button:hover, .soundtrack-dock-header a:hover { background: rgba(233, 223, 201, .12); }
+.soundtrack-dock-header a:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 2px; }
+.soundtrack-media { width: 200px; height: 200px; flex: 0 0 200px; }
+.soundtrack-video, .soundtrack-video iframe { display: block; width: 200px; height: 200px; border: 0; background: #090909; }
+.soundtrack-message.is-error {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 192px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 8px;
+  background: rgba(25, 23, 20, .94);
+  border-radius: 4px;
+  font: 12px/1.45 var(--app-font-mono);
+  overflow-wrap: anywhere;
+}

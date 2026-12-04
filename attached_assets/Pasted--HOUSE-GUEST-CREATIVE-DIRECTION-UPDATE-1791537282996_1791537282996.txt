@@ -1,0 +1,1278 @@
+============================================================
+HOUSE GUEST — CREATIVE DIRECTION UPDATE
+FINAL NAMING + UX ARCHITECTURE
+============================================================
+
+IMPORTANT:
+
+This is an UPDATE to the existing interactive apartment portfolio.
+
+DO NOT rebuild the project from scratch.
+
+DO NOT redesign the apartment.
+
+DO NOT replace or regenerate the approved master apartment image.
+
+DO NOT change the camera angle, furniture, painting, sofa, lighting,
+architecture, object placement, or existing photographic environment.
+
+We are changing:
+
+1. The NAME of the experience
+2. The conceptual framing
+3. The opening screen
+4. The primary interaction architecture
+5. The hover system
+6. Some object roles
+
+The apartment itself remains the approved visual world.
+
+
+============================================================
+NEW NAME
+============================================================
+
+The experience is no longer called:
+
+PLAYER ONE
+
+Remove PLAYER ONE as the title and overall conceptual framework.
+
+The new title is:
+
+HOUSE GUEST
+
+
+The experience should now be framed around the idea that the visitor is
+Brittney Jenkins' HOUSE GUEST.
+
+They have been invited into an apartment.
+
+They are free to look around.
+
+Professional work is embedded throughout the environment.
+
+Personal details and Easter eggs reward curiosity.
+
+The experience begins with an invitation into the apartment and ends,
+if the visitor discovers the front door, with a playful departure.
+
+The website should feel like:
+
+A PORTFOLIO DISGUISED AS A PLACE.
+
+
+Not:
+
+A VIDEO GAME DISGUISED AS A PORTFOLIO.
+
+
+============================================================
+CORE CONCEPT
+============================================================
+
+HOUSE GUEST is an interactive creative portfolio by:
+
+BRITTNEY JENKINS
+CREATIVE DIRECTOR + EXECUTIVE PRODUCER
+
+
+The visitor is positioned at the missing fourth wall of a hyperrealistic
+late-90s / early-2000s NYC sitcom apartment.
+
+They are not a "player."
+
+They are a GUEST.
+
+They enter Brittney's creative world and discover her career through
+objects inside the apartment.
+
+The conceptual language is now:
+
+INVITATION
+
+HOME
+
+DISCOVERY
+
+CURIOSITY
+
+HOSPITALITY
+
+PERSONALITY
+
+STORYTELLING
+
+CREATIVE WORK
+
+
+Retain subtle interaction mechanics inspired by point-and-click discovery,
+but REMOVE unnecessary gaming terminology.
+
+
+============================================================
+OPENING SCREEN
+============================================================
+
+Use the APPROVED APARTMENT MASTER IMAGE as the full-screen background.
+
+The apartment should occupy:
+
+100vw
+100dvh
+
+EDGE TO EDGE.
+
+
+Place a sophisticated dark translucent scrim over the room.
+
+The room must remain clearly visible beneath it.
+
+Do not blur the room heavily.
+
+Do not replace it with black.
+
+
+Opening typography:
+
+
+BRITTNEY JENKINS PRESENTS
+
+
+HOUSE
+GUEST
+
+
+AN INTERACTIVE CREATIVE PORTFOLIO
+
+BY BRITTNEY JENKINS
+
+
+COME ON IN →
+
+
+CREATIVE DIRECTOR + EXECUTIVE PRODUCER
+
+
+SOUND ON / OFF
+
+
+============================================================
+TITLE DESIGN
+============================================================
+
+Retain the sophisticated editorial quality of the existing PLAYER ONE
+title treatment.
+
+HOUSE GUEST should feel:
+
+editorial
+
+cinematic
+
+fashion-forward
+
+late-90s
+
+warm
+
+sophisticated
+
+slightly nostalgic
+
+
+Use the existing cream + warm yellow visual language.
+
+HOUSE may use the primary elegant serif.
+
+GUEST may receive the contrasting italic/editorial treatment previously
+used successfully in the title system.
+
+Do NOT make HOUSE GUEST look like:
+
+a video game logo
+
+graffiti
+
+an arcade title
+
+a sitcom parody logo
+
+a cartoon
+
+a hospitality/hotel website
+
+
+It should feel like the title card of a beautifully art-directed cultural
+project.
+
+
+============================================================
+REMOVE GAMING LANGUAGE
+============================================================
+
+Remove references such as:
+
+PRESS START
+
+PLAYER ONE as the visitor identity
+
+game level
+
+game menu
+
+player navigation
+
+career stats as a "character screen"
+
+game HUD
+
+quests
+
+scores
+
+inventory
+
+game controls
+
+
+Replace:
+
+PRESS START
+
+with:
+
+COME ON IN →
+
+
+The interaction design may still borrow from point-and-click discovery,
+but the visitor should never need to think:
+
+"I am playing a video game."
+
+
+They should think:
+
+"I've been invited into this place."
+
+
+============================================================
+ENTER TRANSITION
+============================================================
+
+When the visitor selects:
+
+COME ON IN →
+
+
+DO NOT navigate to another page.
+
+The apartment is already behind the interface.
+
+Instead:
+
+1. HOUSE GUEST title fades.
+
+2. Supporting typography fades.
+
+3. COME ON IN fades.
+
+4. Dark scrim gradually disappears.
+
+5. Apartment reaches full photographic brightness.
+
+6. Ambient room tone becomes available if sound is enabled.
+
+7. The subtle primary navigation becomes available.
+
+8. The visitor is now free to explore.
+
+
+The emotional effect should be:
+
+THE HOST JUST LET ME INTO THE APARTMENT.
+
+
+============================================================
+SIMPLIFY PRIMARY PORTFOLIO ARCHITECTURE
+============================================================
+
+There should now be only FIVE primary professional destinations.
+
+These five categories must collectively answer:
+
+WHAT DOES BRITTNEY MAKE?
+
+WHAT HAS SHE LED?
+
+HOW DOES SHE THINK?
+
+WHO IS SHE / WHAT CAN SHE DO?
+
+HOW DO I CONTACT HER?
+
+
+============================================================
+01 — THE WORK
+============================================================
+
+PHYSICAL OBJECT:
+
+TELEVISION
+
+
+PURPOSE:
+
+Immediate visual proof of Brittney's creative work.
+
+
+CONTENT:
+
+Creative Director showreel
+
+Selected finished work
+
+High-impact live moments
+
+Professional sports
+
+Experiential
+
+Live entertainment
+
+Touring productions
+
+Creative direction
+
+
+QUESTION ANSWERED:
+
+"What does Brittney make?"
+
+
+============================================================
+02 — PROJECTS
+============================================================
+
+PHYSICAL OBJECT:
+
+VHS COLLECTION
+
+
+PURPOSE:
+
+Deep case studies.
+
+
+INITIAL PROJECTS:
+
+GRAND RAPIDS RISE
+
+BINGO LOCO
+
+RAVE ROUND
+
+REAL BY DESIGN
+
+LESBIANS WHO TECH
+
+SELECTED WORK
+
+
+Each major case study should eventually support:
+
+CONTEXT
+
+CHALLENGE
+
+INSIGHT
+
+BIG IDEA
+
+CREATIVE DIRECTION
+
+THE EXPERIENCE
+
+EXECUTION
+
+LEADERSHIP
+
+IMPACT
+
+FILM
+
+PHOTOGRAPHY
+
+PROCESS
+
+
+QUESTION ANSWERED:
+
+"Can Brittney lead ambitious creative work from idea through execution?"
+
+
+============================================================
+03 — THE PROCESS
+============================================================
+
+PHYSICAL OBJECT:
+
+SKETCHBOOK
+
+
+PURPOSE:
+
+Show how Brittney thinks.
+
+
+CONTENT MAY INCLUDE:
+
+creative strategy
+
+research
+
+concept development
+
+storytelling
+
+creative treatments
+
+moodboards
+
+storyboards
+
+experience maps
+
+show flows
+
+run of show development
+
+production thinking
+
+visual references
+
+iteration
+
+creative decision-making
+
+before / after
+
+behind-the-scenes process
+
+
+QUESTION ANSWERED:
+
+"How does Brittney turn an idea into an experience?"
+
+
+============================================================
+04 — ABOUT + CAPABILITIES
+============================================================
+
+PRIMARY PHYSICAL OBJECT:
+
+NEWSPAPER
+
+
+The newspaper is now the primary About + Capabilities object.
+
+This replaces the previous reliance on PLAYER ONE / game-controller career
+stats.
+
+
+On interaction:
+
+Camera cuts to an overhead insert.
+
+Newspaper unfolds physically.
+
+
+Maintain the existing editorial concept:
+
+WHO THE HELL IS
+BRITTNEY JENKINS?
+
+
+The newspaper experience should contain:
+
+BRITTNEY JENKINS
+
+CREATIVE DIRECTOR + EXECUTIVE PRODUCER
+
+
+BIOGRAPHY
+
+CAREER STORY
+
+EXPERIENCE
+
+LEADERSHIP
+
+CAPABILITIES
+
+INDUSTRIES
+
+RESUME
+
+LINKEDIN
+
+
+Core capabilities may include:
+
+CREATIVE DIRECTION
+
+EXECUTIVE PRODUCTION
+
+EXPERIENTIAL
+
+LIVE ENTERTAINMENT
+
+PROFESSIONAL SPORTS / GAME PRESENTATION
+
+SHOW DESIGN
+
+STORYTELLING
+
+CREATIVE STRATEGY
+
+CREATIVE OPERATIONS
+
+TEAM LEADERSHIP
+
+
+The content architecture should allow verified career metrics to be added.
+
+Do not invent metrics or accomplishments.
+
+
+QUESTION ANSWERED:
+
+"Who is Brittney and what can I hire her to lead?"
+
+
+============================================================
+05 — CONTACT
+============================================================
+
+PHYSICAL OBJECT:
+
+TELEPHONE
+
+
+PURPOSE:
+
+Conversion.
+
+
+On interaction:
+
+Camera may move to a restrained close-up.
+
+
+Display:
+
+WANNA MAKE SOMETHING?
+
+
+Then provide:
+
+EMAIL
+
+LINKEDIN
+
+CONTACT
+
+RESUME SHORTCUT
+
+
+QUESTION ANSWERED:
+
+"How do I talk to Brittney?"
+
+
+============================================================
+PRIMARY NAVIGATION
+============================================================
+
+The only persistent primary interaction index should represent:
+
+01 THE WORK
+
+02 PROJECTS
+
+03 THE PROCESS
+
+04 ABOUT
+
+05 CONTACT
+
+
+Keep it extremely subtle.
+
+No large cards.
+
+No boxes.
+
+No explanatory paragraphs.
+
+No oversized menu.
+
+No object-location instructions.
+
+
+It may live along the lower edge of the viewport.
+
+At rest it should have restrained opacity.
+
+The APARTMENT remains dominant.
+
+
+============================================================
+REMOVE FLOATING LABEL CLUTTER
+============================================================
+
+IMPORTANT:
+
+Do NOT place floating descriptive boxes beside every interactive object.
+
+This previously created:
+
+visual clutter
+
+overlapping typography
+
+an annotated-diagram feeling
+
+too much instruction
+
+
+The new system is simpler.
+
+
+At rest:
+
+NO object labels.
+
+NO yellow outlines.
+
+NO hotspot dots.
+
+NO arrows.
+
+NO floating descriptions.
+
+
+The room should look like a cinematic photograph.
+
+
+============================================================
+HOVER SYSTEM
+============================================================
+
+Only ONE object may be actively highlighted at a time.
+
+
+When a PRIMARY object is hovered:
+
+1. Apply thin warm-yellow silhouette to that physical object.
+
+2. Trigger its tiny micro-animation.
+
+3. Activate the corresponding item in the fixed lower index.
+
+4. If additional identification is necessary, display it in ONE FIXED
+interface caption position.
+
+Do NOT attach floating text to the physical object.
+
+
+Example:
+
+Hover TELEVISION.
+
+Television receives yellow outline.
+
+CRT briefly flickers.
+
+Lower index activates:
+
+01 THE WORK
+
+Optional fixed caption:
+
+TELEVISION
+Featured Work
+
+
+Cursor leaves:
+
+outline disappears
+
+animation settles
+
+caption disappears
+
+index returns to resting state.
+
+
+============================================================
+INDEX → OBJECT
+============================================================
+
+The system also works in reverse.
+
+
+Hover:
+
+01 THE WORK
+
+→ television highlights
+
+
+Hover:
+
+02 PROJECTS
+
+→ VHS collection highlights
+
+
+Hover:
+
+03 THE PROCESS
+
+→ sketchbook highlights
+
+
+Hover:
+
+04 ABOUT
+
+→ newspaper highlights
+
+
+Hover:
+
+05 CONTACT
+
+→ telephone highlights
+
+
+Clicking the index item triggers the same experience as clicking the
+physical object.
+
+
+============================================================
+SECONDARY CREATIVE OBJECTS
+============================================================
+
+These objects remain interactive but DO NOT appear in the primary index.
+
+
+ARENA CREDENTIAL
+
+Purpose:
+
+Direct shortcut to Grand Rapids Rise / Professional Sports Game Presentation.
+
+
+ANSWERING MACHINE
+
+Purpose:
+
+Testimonials / collaborator messages.
+
+
+RECORD PLAYER
+
+Purpose:
+
+Music direction / entertainment programming / performance culture.
+
+
+GAME CONTROLLER
+
+Purpose:
+
+Keep as a nostalgic secondary interaction.
+
+It is NO LONGER called PLAYER ONE.
+
+It is NOT a primary About section.
+
+It may reveal a playful alternate presentation of selected career facts,
+creative trivia, or another small interaction later.
+
+For now, preserve the object but treat it as secondary.
+
+
+============================================================
+TRUE EASTER EGGS
+============================================================
+
+The following should NOT appear in navigation:
+
+COUCH
+
+PAINTING
+
+WINDOW
+
+LAMP
+
+REFRIGERATOR
+
+PLANTS
+
+BOOKS
+
+PERSONAL OBJECTS
+
+CATS
+
+FRONT DOOR
+
+
+They are discovered only through curiosity.
+
+
+The visitor should eventually realize:
+
+NOT EVERYTHING INTERACTIVE IS LISTED.
+
+
+============================================================
+BRITTNEY'S CATS
+============================================================
+
+Representations of Brittney's actual cats will exist naturally inside the
+apartment.
+
+They are true Easter eggs.
+
+
+At rest:
+
+no outline
+
+no label
+
+no navigation reference
+
+
+On hover:
+
+thin warm-yellow silhouette
+
+fixed caption reveals only:
+
+[CAT NAME]
+
+
+Do NOT say:
+
+CLICK THE CAT
+
+VIEW INSTAGRAM
+
+CAT EASTER EGG
+
+
+Clicking the cat opens a small physical-feeling photo experience using
+actual supplied photographs.
+
+Preferred visual metaphors:
+
+Polaroids
+
+contact sheet
+
+photo booth strip
+
+small photo album
+
+
+Include:
+
+[CAT NAME]
+
+actual photos
+
+and, when supplied:
+
+SEE MORE →
+
+
+SEE MORE opens that cat's Instagram profile in a new tab.
+
+
+Cats should have restrained micro-movements where technically sustainable:
+
+slow blink
+
+ear twitch
+
+tail flick
+
+small head movement
+
+
+Keep them photorealistic and subtle.
+
+
+============================================================
+FRONT DOOR — DEPARTURE EASTER EGG
+============================================================
+
+The apartment front door is a hidden secondary interaction.
+
+It is NOT listed in navigation.
+
+At rest:
+
+completely normal door
+
+no label
+
+no outline
+
+
+On intentional hover:
+
+thin warm-yellow silhouette
+
+
+On click:
+
+1. Deadbolt subtly unlocks.
+
+2. Door cracks open a few inches.
+
+3. Warm hallway light spills subtly into the apartment.
+
+4. Very faint exterior ambience enters if sound is enabled.
+
+5. Keep the master camera fixed.
+
+6. Do not generate a completely new hallway.
+
+
+Then reveal in the FIXED interaction-caption area:
+
+
+HEADED OUT?
+
+Don't forget your headphones.
+
+LISTEN ON SPOTIFY →
+
+
+Selecting:
+
+LISTEN ON SPOTIFY →
+
+opens Brittney's supplied Spotify playlist URL in a NEW TAB.
+
+
+Then:
+
+door gently closes
+
+hallway light disappears
+
+room ambience returns
+
+apartment returns to exact master state
+
+
+This is the departure bookend to:
+
+COME ON IN.
+
+
+============================================================
+NARRATIVE ARC
+============================================================
+
+The experience now has a simple narrative:
+
+
+ARRIVAL
+
+BRITTNEY JENKINS PRESENTS
+
+HOUSE GUEST
+
+COME ON IN →
+
+
+↓
+
+THE APARTMENT IS REVEALED
+
+
+↓
+
+THE VISITOR EXPLORES
+
+
+↓
+
+PRIMARY OBJECTS REVEAL BRITTNEY'S WORK
+
+
+↓
+
+SECONDARY OBJECTS REVEAL ADDITIONAL CREATIVE CONTEXT
+
+
+↓
+
+EASTER EGGS REVEAL PERSONALITY
+
+
+↓
+
+THE VISITOR MAY DISCOVER THE CATS
+
+
+↓
+
+EVENTUALLY THE VISITOR MAY DISCOVER THE FRONT DOOR
+
+
+↓
+
+HEADED OUT?
+
+Don't forget your headphones.
+
+LISTEN ON SPOTIFY →
+
+
+The beginning and ending should feel connected.
+
+
+============================================================
+VISUAL HIERARCHY
+============================================================
+
+At all times prioritize:
+
+1. THE APARTMENT
+
+2. THE CURRENTLY ACTIVE OBJECT
+
+3. THE WORK / CONTENT
+
+4. QUIET NAVIGATION
+
+
+Do NOT allow interface elements to compete with the environment.
+
+
+At any normal moment:
+
+ONE object may be highlighted.
+
+ONE navigation item may be active.
+
+ONE micro-animation may occur.
+
+Everything else remains visually quiet.
+
+
+============================================================
+TOP NAVIGATION
+============================================================
+
+Update global identity from:
+
+PLAYER ONE
+BRITTNEY JENKINS
+
+
+to:
+
+HOUSE GUEST
+BRITTNEY JENKINS
+
+
+Keep:
+
+ABOUT
+ALL WORK
+RESUME
+CONTACT
+SOUND
+
+
+This navigation should remain restrained.
+
+
+============================================================
+REMOVE REDUNDANT UI
+============================================================
+
+Remove:
+
+WORDS toggle
+
+YELLOW HIGHLIGHTS toggle
+
+HOW TO EXPLORE
+
+SKIP EXPERIENCE
+
+THE APARTMENT IS THE INTERFACE section
+
+CHOOSE A ROOM OBJECT section
+
+KEYBOARD + TOUCH READY promotional badge
+
+large object directory below the apartment
+
+any duplicated explanation of how the experience works
+
+
+ALL WORK already provides the efficient conventional path for recruiters
+who do not want to explore.
+
+
+============================================================
+FULL-SCREEN RULE
+============================================================
+
+The master apartment experience should be a TRUE FULL-SCREEN environment.
+
+No conventional webpage section should be visible beneath it.
+
+No scroll should be required to experience the master environment.
+
+Use the full viewport.
+
+The apartment should feel like a PLACE, not a hero image.
+
+
+============================================================
+CRITICAL IMAGE CONTINUITY
+============================================================
+
+DO NOT CHANGE THE APPROVED MASTER APARTMENT IMAGE.
+
+Specifically preserve:
+
+camera position
+
+crop
+
+architecture
+
+cognac sectional
+
+coffee table
+
+television
+
+VHS area
+
+kitchen
+
+dining area
+
+windows
+
+front door
+
+record player
+
+plants
+
+rug
+
+lighting
+
+decor
+
+object positions
+
+
+MOST IMPORTANT:
+
+DO NOT MUTATE THE PAINTING ABOVE THE SOFA.
+
+The painting is based on Brittney's actual artwork.
+
+Do not redraw it.
+
+Do not reinterpret it.
+
+Do not regenerate it.
+
+Do not change its figure.
+
+Do not change its colors.
+
+Do not replace it.
+
+Preserve it exactly from the approved master image.
+
+
+============================================================
+FINAL CREATIVE PRINCIPLE
+============================================================
+
+HOUSE GUEST is not a game.
+
+HOUSE GUEST is not a website with an apartment background.
+
+HOUSE GUEST is an interactive creative portfolio presented as a place.
+
+
+The visitor is not a player.
+
+THEY ARE A GUEST.
+
+
+The apartment is not decoration.
+
+THE APARTMENT IS THE INTERFACE.
+
+
+The professional work demonstrates:
+
+WHAT BRITTNEY CAN DO.
+
+
+The process demonstrates:
+
+HOW BRITTNEY THINKS.
+
+
+The case studies demonstrate:
+
+HOW BRITTNEY LEADS.
+
+
+The personal objects demonstrate:
+
+WHO BRITTNEY IS.
+
+
+The hidden interactions reward:
+
+CURIOSITY.
+
+
+The opening says:
+
+COME ON IN.
+
+
+The door says:
+
+HEADED OUT?
+DON'T FORGET YOUR HEADPHONES.
+
+
+Preserve the existing approved visual environment and refactor the current
+experience around this new HOUSE GUEST concept.

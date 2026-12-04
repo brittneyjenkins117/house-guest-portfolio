@@ -1,0 +1,16 @@
+- [Room continuity and hidden discoveries](room-continuity.md) — preserve the approved photographic set; cat Easter eggs must remain unannounced and outside navigation.
+- [House Guest direction](house-guest-direction.md) — invitation-led identity replaces PLAYER ONE; preserve the apartment and painting, with arrival/departure bookends.
+- [Baltimore soundtrack](soundtrack-policy.md) — approved visible YouTube playback; global Sound controls pause/resume one player independently of the painting panel.
+- [Room background approval](room-placement-reference.md) — use the approved clean photo; later quiet-navigation rules supersede permanent annotations.
+- [Image edit framing](image-edit-framing.md) — AI retouching may crop wide images; inspect the full scene before mapping silhouettes.
+- [Five-destination architecture](five-destination-architecture.md) — exactly five primary links; a clean resting room and one active object, index item, and micro-animation.
+- [Hotspot occlusion](hotspot-occlusion.md) — visual SVG masking alone does not reliably exclude foreground props from pointer hits.
+- [Browser media codecs](media-browser-codecs.md) — test browsers and system Chromium can decode different formats; check codec support before treating MP4 failures as broken delivery.
+- [Panel focus and pointer intent](interaction-intent.md) — preserve keyboard focus after closing panels, but clear linked room highlights when the pointer moves elsewhere.
+- [Window interlude](window-interlude.md) — hidden window allows a temporary push into a separate NYC photo/story state; Back Inside restores the exact resting apartment.
+- [Bodega Run arcade](bodega-arcade.md) — hidden controller launches a playable NYC game via the existing CRT; preserve the apartment and keep the portfolio non-game-themed.
+- [Responsive apartment](responsive-room.md) — phones swipe across the approved photographic set; preserve its proportions and laptop layouts.
+- [Skrewball story](skrewball-story.md) — the supplied Canva treatment leads into the existing activation film; distinguish proposed show flow from verified outcomes.
+- [Case-study direction](case-study-direction.md) — omit empty Execution chapters from pitches; use one original-plan cover, real execution evidence, and a concise numbered index.
+- [Pitch status](pitch-status.md) — CINE IT! is unproduced original IP; Bingo Loco × IRL is a 90-minute pre-show sponsorship pitch, not a completed activation.
+- [Media tooling](media-tooling.md) — reference-sheet composition must not depend on ImageMagick's implicit default font.

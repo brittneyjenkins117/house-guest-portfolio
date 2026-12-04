@@ -1,0 +1,239 @@
+============================================================
+HIDDEN EASTER EGG — BRITTNEY'S CATS
+============================================================
+
+Add representations of Brittney's cats naturally into the apartment.
+
+IMPORTANT:
+
+THE CATS ARE NOT PRIMARY NAVIGATION.
+
+Do NOT include them in:
+
+- the Explore the Room index
+- introductory instructions
+- portfolio navigation
+- the list of discoverable objects
+- any tutorial
+
+They are TRUE EASTER EGGS.
+
+The visitor should discover them naturally.
+
+
+============================================================
+PLACEMENT
+============================================================
+
+The cats should feel like they genuinely live in this apartment.
+
+They should NOT:
+
+sit perfectly posed toward the camera
+
+look like decorative props
+
+sit beside each other symmetrically
+
+occupy visually dominant positions
+
+look like obvious website buttons
+
+Instead, place them naturally within the existing room.
+
+Potential behavior:
+
+CAT 01
+
+Relaxing on the cognac sectional, curled into a corner of the sofa,
+or perched naturally along the back/arm.
+
+CAT 02
+
+Somewhere slightly harder to notice:
+
+near the window
+
+on/near shelving
+
+beside a plant
+
+under or near furniture
+
+looking out the window
+
+resting somewhere within the room
+
+The placement should create different levels of discovery.
+
+One cat can be relatively easy to notice.
+
+The second should reward closer exploration.
+
+
+============================================================
+VISUAL ACCURACY
+============================================================
+
+I will provide reference photographs of Brittney's actual cats.
+
+Use those images to create recognizable, photorealistic representations
+of the cats while maintaining the visual realism of the apartment.
+
+Preserve important identifying characteristics from the reference photos:
+
+- coat color
+- coat pattern
+- facial markings
+- eye color where visible
+- approximate size
+- body shape
+- distinguishing features
+
+Do NOT invent different breeds, markings, or colors.
+
+They should look physically integrated into the same photographic
+environment:
+
+correct scale
+
+correct perspective
+
+correct shadows
+
+correct lighting direction
+
+realistic fur
+
+appropriate contact shadows against furniture/floor
+
+They should not look pasted into the photograph.
+
+
+============================================================
+CAT HOVER BEHAVIOR
+============================================================
+
+At rest:
+
+NO LABEL.
+
+NO OUTLINE.
+
+NO indication that the cat is interactive.
+
+The cat simply exists in the room.
+
+When the visitor intentionally hovers over the cat:
+
+apply the same thin warm-yellow interaction outline used elsewhere.
+
+Then reveal a tiny label using the cat's actual name:
+
+[CAT NAME]
+
+Do NOT initially explain what clicking does.
+
+The mystery is part of the interaction.
+
+
+============================================================
+CAT MICRO-ANIMATIONS
+============================================================
+
+Give each cat an extremely subtle idle or hover animation.
+
+Keep this photorealistic and restrained.
+
+Possible actions:
+
+ear twitch
+
+slow blink
+
+tail flick
+
+small head turn
+
+stretch
+
+look toward cursor
+
+brief paw movement
+
+Do NOT:
+
+make them cartoonish
+
+make them talk
+
+make them perform exaggerated movements
+
+make them constantly move
+
+The visitor should occasionally wonder whether they just saw the cat move.
+
+This should feel like a living animal existing inside the apartment.
+
+
+============================================================
+CLICK INTERACTION
+============================================================
+
+When a cat is clicked:
+
+Do NOT navigate away immediately.
+
+Use a playful photographic interaction.
+
+Camera may gently push toward the cat.
+
+Then reveal a small physical-feeling photo experience containing actual
+photos of that cat.
+
+Possible presentation:
+
+POLAROID STACK
+
+CONTACT SHEET
+
+PHOTO ALBUM
+
+PHOTO BOOTH STRIP
+
+or another photographic format consistent with the late-90s / early-2000s
+world.
+
+Display:
+
+[CAT NAME]
+
+Then several real photographs.
+
+Include a discreet option:
+
+SEE MORE →
+
+If the cat has an Instagram account, SEE MORE may open the cat's Instagram
+profile in a new tab.
+
+Do not turn this into a large portfolio case-study interface.
+
+This interaction should be delightful, quick, and completely unnecessary
+to understanding Brittney's professional work.
+
+
+============================================================
+IMPORTANT EASTER EGG PRINCIPLE
+============================================================
+
+The cats exist specifically to reward exploration.
+
+A recruiter could view Brittney's entire professional portfolio without
+ever discovering them.
+
+Someone who spends time exploring the apartment gets a small glimpse into
+the person behind the work.
+
+This same philosophy should guide other hidden Easter eggs throughout the
+room.

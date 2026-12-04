@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "sW-xTrSKxQ24bKXDyUzkk"
+uri = "file://generated-artifacts/cine-it-pitch/cine-it-2027-title-page.png"
+type = "image"
+title = "CINE IT! — Original title-page capture"
+description = "Captured directly from page one of your 23-page executive pitch PDF."
+logical_id = "bf66e638-80d4-49cb-a6bb-8e0ed1dba051"
+content_hash = "sha256:2d97854b57e586fe96bfca32bc780bdb292b797874ede9751cbd8ef822c20efd"
+size = 1036175
+mtime_ms = 1796272786524
+storage_uri = "gcs://replit-rams-assets-riker/rams/assets/repl:56794ed2-19d4-43c2-a16f-efa6c8a5902f/bf66e638-80d4-49cb-a6bb-8e0ed1dba051/e32dac7c-f5e3-44cf-a492-172af7934225"
+storage_version_token = "1796273093697219"
+content_type = "image/png"

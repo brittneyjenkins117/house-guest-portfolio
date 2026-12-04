@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "HOUSE GUEST — Brittney Jenkins"
+description = "An invitation into Brittney Jenkins’ creative world: an interactive Creative Director and Executive Producer portfolio discovered through an approved photographic apartment, professional work, and personal details."
+version = "1.0.0"
+id = "artifacts/player-one-portfolio"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24409
+
+[services.development]
+run = "pnpm --filter @workspace/player-one-portfolio run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/player-one-portfolio", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/player-one-portfolio/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24409"
+BASE_PATH = "/"

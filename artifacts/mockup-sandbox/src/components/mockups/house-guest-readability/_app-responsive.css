@@ -1,0 +1,76 @@
+/* Responsive overrides preserve the photographic set and its shared SVG coordinates. */
+.hg-stage { overflow-anchor: none; }
+.hg .title-sound-control {
+  right: max(clamp(14px, 3vw, 36px), env(safe-area-inset-right, 0px));
+}
+.hg .hg-topbar {
+  height: calc(64px + env(safe-area-inset-top, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-left: max(clamp(14px, 3vw, 36px), env(safe-area-inset-left, 0px));
+  padding-right: max(clamp(14px, 3vw, 36px), env(safe-area-inset-right, 0px));
+}
+.hg .title-sound-control { top: env(safe-area-inset-top, 0px); min-width: 44px; }
+.hg .direct-nav .sound-control { min-height: 44px; min-width: 44px; justify-content: flex-end; }
+.hg .title-footer { bottom: max(4px, env(safe-area-inset-bottom, 0px)); }
+.hg .caption-slot { max-width: calc(100vw - 28px); overflow-wrap: anywhere; }
+.detail-panel { height: 100dvh; min-height: 0; max-height: 100dvh; }
+.panel-topline, .panel-footer { flex-shrink: 0; }
+.panel-body { min-height: 0; overscroll-behavior: contain; overflow-wrap: anywhere; }
+.panel-topline { padding-top: env(safe-area-inset-top, 0px); }
+.panel-footer { padding-bottom: max(13px, env(safe-area-inset-bottom, 0px)); }
+.icon-button, .np-close, .cat-album-close, .cat-photo-controls button, .ws-x, .ws-arrow {
+  min-width: 44px;
+  min-height: 44px;
+  flex-shrink: 0;
+}
+.start-button { min-height: 44px; }
+.soundtrack-dock { max-height: calc(100dvh - 16px); }
+.soundtrack-dock-header { width: 44px; flex-basis: 44px; padding: 0; }
+.soundtrack-dock-header button, .soundtrack-dock-header a { width: 44px; height: 44px; }
+
+@media (max-width: 760px) {
+  .hg .hg-topbar {
+    min-height: calc(56px + env(safe-area-inset-top, 0px));
+    height: auto;
+    align-items: center;
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .hg .title-sound-control { top: calc(3px + env(safe-area-inset-top, 0px)); }
+  .hg-chrome .index-bar { opacity: 1; column-gap: 4px; }
+  .hg-chrome .index-item { font-size: 10px !important; line-height: 1.3; padding-right: 0; min-width: 0; }
+  .hg-chrome .index-item em { display: none; }
+  .hg-chrome .index-item b { font-size: 9px; }
+  .detail-panel { min-height: 0; height: 94dvh; max-height: 94dvh; }
+  .panel-topline { padding-top: 0; }
+  .hg .caption-slot { bottom: max(24px, env(safe-area-inset-bottom, 0px)); font-size: 11px; }
+}
+
+@media (min-width: 761px) {
+  .detail-panel--case, .detail-panel--directory { width: min(1080px, calc(100% - 56px)); }
+}
+
+@media (max-width: 760px) and (orientation: portrait) {
+  /* Native horizontal scrolling makes the TV, window, phone and door reachable. */
+  .hg:not(.hg-title) .hg-stage {
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    touch-action: pan-x pinch-zoom;
+  }
+  .hg:not(.hg-title) .hg-stage::-webkit-scrollbar { display: none; }
+  .hg:not(.hg-title) .scene-world { left: 0; translate: 0 -50%; }
+}
+
+@media (max-height: 700px) {
+  .hg .title-card {
+    min-height: calc(100dvh - 16px);
+    padding-top: max(22px, env(safe-area-inset-top, 0px));
+    padding-bottom: 42px;
+  }
+  .hg .title-presenter { margin-bottom: 10px; }
+  .hg .title-rule { margin-bottom: 10px; }
+  .hg .title-card h1 { font-size: clamp(42px, min(13vw, 15dvh), 105px); }
+  .hg .title-subtitle { margin: 10px 0 14px; font-size: 9px; line-height: 1.5; }
+  .hg .start-button { padding: 10px 16px; }
+}

@@ -1,0 +1,671 @@
+============================================================
+HOUSE GUEST — WINDOW EASTER EGG UPDATE
+A NEW YORK STORY
+============================================================
+
+IMPORTANT:
+
+The WINDOW already exists physically inside the approved HOUSE GUEST
+master apartment image.
+
+This interaction MUST BEGIN FROM THAT EXACT WINDOW.
+
+Do not replace the master window.
+
+Do not redesign it.
+
+Do not insert the NYC skyline into the window while the apartment is in
+its normal resting state.
+
+Do not change the apartment master plate.
+
+The interaction should feel like the visitor DISCOVERS the existing
+window and then moves through it into a short personal NYC story.
+
+
+============================================================
+ROLE OF THE WINDOW
+============================================================
+
+The window is a SECONDARY EASTER EGG.
+
+It is NOT included in:
+
+THE WORK
+PROJECTS
+THE PROCESS
+ABOUT
+CONTACT
+
+It is NOT listed in the primary lower navigation.
+
+It should be discovered naturally.
+
+Conceptually, the window represents:
+
+BRITTNEY + NEW YORK CITY
+
+The apartment tells us where Brittney is.
+
+The window tells us something about the city that shaped her.
+
+
+============================================================
+RESTING STATE
+============================================================
+
+In the normal HOUSE GUEST apartment:
+
+the window remains EXACTLY as it appears in the approved master image.
+
+No permanent yellow outline.
+
+No label.
+
+No hotspot dot.
+
+No NYC text.
+
+No skyline replacement.
+
+No animation calling attention to it.
+
+It should simply look like part of the apartment.
+
+
+============================================================
+WINDOW HOVER
+============================================================
+
+When the visitor intentionally hovers over the existing window:
+
+apply the standard thin warm-yellow silhouette around the WINDOW AREA.
+
+Use the existing fixed interaction-caption position.
+
+Display:
+
+THE WINDOW
+
+New York, for a minute.
+
+
+Do NOT place a floating text box directly beside the window.
+
+Do NOT cover the physical window with typography.
+
+
+Optional subtle micro-animation:
+
+the blinds move almost imperceptibly
+
+or
+
+the curtain responds to a faint draft
+
+or
+
+the exterior light changes very slightly
+
+
+Keep this extremely restrained.
+
+
+============================================================
+WINDOW CLICK — CAMERA TRANSITION
+============================================================
+
+When the visitor clicks the window:
+
+DO NOT instantly open a modal.
+
+DO NOT abruptly replace the apartment with another webpage.
+
+Instead create a cinematic transition originating from the physical
+window.
+
+
+Sequence:
+
+1.
+
+The rest of the apartment subtly becomes less prominent.
+
+
+2.
+
+NYC exterior ambience slowly becomes more noticeable if sound is enabled.
+
+Possible sounds:
+
+distant traffic
+
+a horn far away
+
+subtle city movement
+
+very distant train
+
+general NYC room-window ambience
+
+
+Do NOT make this loud.
+
+
+3.
+
+The camera begins a slow cinematic push toward the EXISTING WINDOW.
+
+The camera should travel visually from:
+
+MASTER APARTMENT SHOT
+
+toward:
+
+WINDOW
+
+
+4.
+
+The window progressively occupies more of the viewport.
+
+
+5.
+
+As we approach the glass, transition seamlessly into the dedicated
+full-screen NYC visual experience.
+
+
+The viewer should understand:
+
+I CLICKED THE WINDOW.
+
+I MOVED TOWARD THE WINDOW.
+
+NOW I AM LOOKING OUT OF IT.
+
+
+============================================================
+NYC WINDOW EXPERIENCE
+============================================================
+
+After the camera transition, reveal a gorgeous full-screen NYC sunset /
+blue-hour view.
+
+Creative direction:
+
+NEW YORK CITY AT SUNSET
+
+warm pink sky
+
+golden city lights beginning to appear
+
+Manhattan skyline
+
+Brooklyn Bridge prominently visible
+
+East River
+
+cinematic atmospheric depth
+
+late-day warmth
+
+romantic without becoming fantasy
+
+photographic realism
+
+editorial photography
+
+New York as lived experience, not tourism advertising
+
+
+The final composition should feel as though HOUSE GUEST has momentarily
+opened a larger emotional window into Brittney's relationship with NYC.
+
+
+============================================================
+IMPORTANT GEOGRAPHIC NOTE
+============================================================
+
+The skyline composition does not need to pretend that the literal
+architecture visible from the master apartment could physically produce
+this exact landmark view.
+
+This is an EASTER EGG / MEMORY INTERLUDE.
+
+Treat the transition as moving from:
+
+THE PHYSICAL WINDOW
+
+into:
+
+BRITTNEY'S NEW YORK
+
+
+Do not attempt to mutate the original apartment architecture simply to
+make the landmark geography literal.
+
+
+============================================================
+VISUAL DIRECTION
+============================================================
+
+Use the approved NYC editorial mockup as the CREATIVE REFERENCE for this
+interaction.
+
+Preserve its strongest qualities:
+
+warm pink sunset
+
+glowing skyline
+
+Brooklyn Bridge
+
+cinematic NYC atmosphere
+
+editorial typography
+
+warm interior framing
+
+personal objects
+
+intimate storytelling
+
+nostalgia
+
+photographic realism
+
+
+However:
+
+DO NOT treat the mockup text as final copy.
+
+Build the experience so all text is real HTML/CSS typography and remains
+editable.
+
+Do NOT bake story copy permanently into an image.
+
+
+============================================================
+THE STORY
+============================================================
+
+This should be a SHORT personal interlude.
+
+Not a biography.
+
+Not a résumé.
+
+Not a project case study.
+
+Not an essay.
+
+The central story:
+
+BRITTNEY HAS LIVED IN NEW YORK CITY FOR 22 YEARS.
+
+
+Use this as the opening statement:
+
+22 YEARS
+IN NEW YORK.
+
+
+Then a short first-person reflection.
+
+Use placeholder copy initially if final writing has not been approved.
+
+The tone should feel:
+
+personal
+
+observant
+
+funny when appropriate
+
+affectionate
+
+earned
+
+specific
+
+not sentimental for sentimentality's sake
+
+
+The visitor should understand:
+
+New York isn't just where Brittney lives.
+
+It is part of how she sees, creates, works and moves through the world.
+
+
+============================================================
+THE BEC
+============================================================
+
+Include a BACON, EGG & CHEESE breakfast sandwich as a small physical
+storytelling object.
+
+It should appear naturally within the scene.
+
+Think:
+
+foil-wrapped bodega BEC
+
+coffee nearby
+
+something placed on a windowsill / table / surface while looking out at
+the city
+
+
+Do NOT turn the BEC into a giant graphic.
+
+It is a cultural detail.
+
+It should feel like:
+
+OF COURSE THAT'S THERE.
+
+
+If appropriate, a tiny interaction can reveal:
+
+BEC.
+
+If you know, you know.
+
+
+Keep it restrained.
+
+
+============================================================
+THREE TYPES OF NEW YORKERS
+============================================================
+
+Include a short editorial "train of thought" about three different
+relationships people have with New York.
+
+
+Use three categories:
+
+THE NATIVE
+
+THE COMMUTER
+
+THE TRANSPLANT
+
+
+This should NOT read like an objective sociological claim.
+
+Frame it clearly as Brittney's playful observation / train of thought.
+
+The tone should be affectionate rather than judgmental.
+
+
+============================================================
+THE NATIVE
+============================================================
+
+Concept:
+
+New York is the starting point.
+
+The city isn't something they chose.
+
+It's simply home.
+
+They know rhythms, shortcuts, rules and references that were learned by
+living them rather than studying them.
+
+
+Keep final copy SHORT.
+
+
+============================================================
+THE COMMUTER
+============================================================
+
+Concept:
+
+They enter and leave the city.
+
+They help keep it moving.
+
+Work.
+
+Opportunity.
+
+School.
+
+Culture.
+
+Ambition.
+
+Different zip code.
+
+Same ecosystem.
+
+
+Keep final copy SHORT.
+
+
+============================================================
+THE TRANSPLANT
+============================================================
+
+This is Brittney's perspective.
+
+Concept:
+
+You came here intentionally.
+
+Maybe chasing something.
+
+Maybe becoming something.
+
+Eventually the city stopped being the place you moved to and became
+home.
+
+
+This is where Brittney's:
+
+22 YEARS IN NYC
+
+story should emotionally land.
+
+
+Do not position the transplant as better than the native or commuter.
+
+The three perspectives simply describe different relationships with the
+same city.
+
+
+============================================================
+WRITING STYLE
+============================================================
+
+Keep this entire section extremely concise.
+
+We are creating:
+
+A TRAIN OF THOUGHT
+
+not:
+
+A MANIFESTO.
+
+
+Think:
+
+short editorial fragments
+
+observations
+
+memories
+
+small cultural details
+
+rather than large paragraphs.
+
+
+The visitor should be able to experience the entire window interaction in
+approximately 30–60 seconds if they choose.
+
+
+============================================================
+INTERACTION DESIGN
+============================================================
+
+Do NOT present all NYC content simultaneously.
+
+Create a short progression.
+
+
+Possible sequence:
+
+
+01
+
+22 YEARS
+IN NEW YORK.
+
+
+02
+
+short Brittney reflection
+
+
+03
+
+THREE TYPES OF NEW YORKERS
+
+
+04
+
+THE NATIVE
+
+
+05
+
+THE COMMUTER
+
+
+06
+
+THE TRANSPLANT
+
+
+07
+
+small closing thought
+
+
+Allow:
+
+subtle arrow navigation
+
+scroll progression
+
+or restrained click progression
+
+
+Do NOT create a complicated carousel UI.
+
+
+============================================================
+CLOSING THOUGHT
+============================================================
+
+End quietly.
+
+Possible placeholder sentiment:
+
+22 years later,
+I'm still here.
+
+
+Do NOT finalize this exact line unless approved.
+
+Leave the closing copy editable.
+
+
+============================================================
+RETURN TO THE APARTMENT
+============================================================
+
+Provide a subtle:
+
+← BACK INSIDE
+
+
+When selected:
+
+reverse the visual logic.
+
+The NYC experience recedes.
+
+Return toward the physical apartment window.
+
+Restore the exact HOUSE GUEST master apartment.
+
+No object positions change.
+
+No lighting changes.
+
+No environmental continuity errors.
+
+
+The visitor should feel like:
+
+I looked out the window for a minute.
+
+Now I'm back in the room.
+
+
+============================================================
+CRITICAL TECHNICAL RULE
+============================================================
+
+Do NOT attempt to generate this NYC experience by modifying the master
+apartment image.
+
+Treat it as a SEPARATE cinematic state connected to the existing window.
+
+Architecture:
+
+MASTER APARTMENT
+
+→ WINDOW HOVER
+
+→ WINDOW PUSH-IN TRANSITION
+
+→ NYC STORY STATE
+
+→ RETURN TRANSITION
+
+→ EXACT MASTER APARTMENT
+
+
+This protects the approved apartment from image mutation.
+
+
+============================================================
+FINAL PURPOSE
+============================================================
+
+The WINDOW is not another résumé section.
+
+It is a glimpse of the person behind the work.
+
+HOUSE GUEST's primary interactions answer:
+
+WHAT DOES BRITTNEY DO?
+
+
+The window answers something different:
+
+WHERE DID SOME OF BRITTNEY COME FROM?
+
+
+It should feel like the visitor wandered over to the window,
+looked outside,
+and Brittney told them a very short story about New York.
